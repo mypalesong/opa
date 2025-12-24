@@ -1,0 +1,10 @@
+{
+  "label": "실전 예제",
+  "position": 5,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "OPA를 활용한 실전 예제를 살펴봅니다."
+  }
+}

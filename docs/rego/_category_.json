@@ -1,0 +1,10 @@
+{
+  "label": "Rego 언어",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "OPA의 정책 작성 언어인 Rego에 대해 알아봅니다."
+  }
+}
